@@ -1,0 +1,17 @@
+{
+  "name": "VAYU AI \u2014 Breathe Smart. Live Healthy.",
+  "short_name": "VAYU AI",
+  "description": "An air-quality monitoring and awareness project aligned with SDG 13.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071723",
+  "theme_color": "#071b2b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
